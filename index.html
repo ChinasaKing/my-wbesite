@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+<title>Simple Website</title>
+<style>
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+  }
+
+  .background-container {
+    background-image: url('pic4.jpg'); /* Change 'ziscotech.jpg' to the path of your image */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 90vh; /* Ensures the background covers the entire viewport height */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .topnav {
+    overflow: hidden;
+    text-align: right; /* Align the links to the right */
+    padding: 10px; /* Add some padding for better visibility */
+    position: absolute; /* Position the navigation bar relative to the viewport */
+    top: 10px; /* Adjust top position for better placement */
+    right: 10px; /* Adjust right position for better placement */
+    z-index: 1; /* Ensure the navigation bar appears above the background */
+  }
+
+  .topnav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px; /* Adjust padding for better spacing */
+    margin: 0 10px; /* Add some margin for better separation */
+    background-color: purple; /* Set background color to purple */
+    border: none; /* Remove border */
+    border-radius: 5px; /* Add border radius for rounded corners */
+    cursor: pointer; /* Change cursor to pointer */
+  }
+
+  .topnav a:hover {
+    background-color: gold;
+  }
+   .comment section{
+    background-color:purple ;
+    height:80px;
+    width:80px;
+    
+   }
+   .image-container {
+    display: flex;
+    justify-content:space-between; /* Distribute space between the images */
+      
+  }
+
+  .side-image {
+    border-radius:10%; /* Decreased border radius for a smoother look */
+    transition: 0.3s;
+  }
+
+  .side-image:hover {
+    box-shadow: 0 0 20px 0px black;
+    transition: 0.5s;
+  }
+  H1{
+    text-align: center;
+    color: purple;
+  }
+  footer {
+  background-color:rgb(83, 14, 83); /* Background color for the entire footer */
+  color: white; /* Text color for the footer */
+  padding: 20px 0; /* Padding for the top and bottom */
+  margin-top: 20px;
+  padding: 10px;
+  
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+  text-align: center; /* Center-align the links */
+  cursor: pointer; /* Change cursor to pointer */
+  border-radius: 5px; /* Add border radius for rounded corners */
+  padding: 10px;
+}
+
+.footer-links li {
+  display: inline;
+  margin-right: 20px;
+}
+
+.footer-links li a {
+  text-decoration: none;
+  color: white;
+  font-size: 16px; /* Adjust the font size */
+  transition: color 0.3s;
+}
+
+.footer-links li a:hover {
+  color:gold;
+}
+
+
+.social-icons {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.social-icons a {
+  display: inline-block;
+  margin-right: 20px;
+  color:white;
+}
+.social-icons a:hover {
+  color:gold;
+}
+h1 {
+text-align:center;
+}
+p {
+  text-align:center;
+}
+@media only screen and (max-width: 768px) {
+    .nav ul {
+        display:none; /* Hide the navigation links */
+    }
+}
+.logo img {
+    width: 261px;
+    height: 60px;
+    position: fixed;
+    left: 2px;
+    top: 0;
+}
+</style>
+</head>
+<body>
+<div class="logo">
+        <a href="#"><img src="Site Logo.png" width="261" height="60"></a>
+</div>
+<div class="topnav">
+  <a href="index.html">Home</a>
+  <a href="demo.html">Demo</a>
+  <a href="contact.html">Contact Us</a>
+</div>
+</div>
+<div class="background-container">
+  <!-- Content inside background container if needed -->
+</div>
+</div>
+<h1>EMPTY DIV</h1>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<div class="image-container">
+  <img src="pexels-william-fortunato-6140678.jpg" width="450" height="300" class="side-image">
+  <img src="pexels-katerina-holmes-5905563.jpg" width="450" height="300" class="side-image">
+  <img src="ziscotech.jpg" width="450" height="300" class="side-image">
+</div>
+<footer>
+  <ul class="footer-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="Demo.html">Demo</a></li>
+    <li><a href="Contact.HTML">Contact Us</a></li>
+    </ul>
+  <p = align = "Right" ><i>@Powered by white carnation</i></p>
+  <div class="social social-icons">
+      <div class="social-icons">
+          <a href="https://www.facebook.com" target="_blank"><i class="fab fa-facebook"></i></a>
+          <a href="https://www.twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+          <a href="https://www.instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js" integrity="sha384-0pUGZvbkm6XF6gxjEnlmuGrJXVbNuzT9qBBavbLwCsOGabYfZo0T0to5eqruptLy" crossorigin="anonymous"></script>
+</footer>
+</body>
+</html>
